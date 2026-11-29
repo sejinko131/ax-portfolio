@@ -1,43 +1,129 @@
 :root {
   color-scheme: light;
-  font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
-  color: #252525;
-  background: #fff;
+  --paper: #faf8f2;
+  --ink: #202820;
+  --text: #343c35;
+  --muted: #586359;
+  --accent: #225646;
+  --rule: #d2d7cc;
+  --heading-font: "Noto Serif KR", Batang, serif;
+  --body-font: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  font-family: var(--body-font);
+  color: var(--text);
+  background: var(--paper);
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.85;
+  font-size: 1.0625rem;
+  line-height: 1.95;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
 
 .document {
-  max-width: 43rem;
+  max-width: 68rem;
   margin-inline: auto;
-  padding: clamp(2rem, 7vw, 4.5rem) 1.25rem;
+  padding: 0 clamp(1.25rem, 6vw, 4rem) clamp(3rem, 9vw, 7rem);
+}
+
+.masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.name {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--heading-font);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.profile {
+  font-size: 0.875rem;
+}
+
+.intro {
+  padding-block: clamp(2.7rem, 7vw, 6.2rem) clamp(2.7rem, 6.2vw, 5rem);
+}
+
+.eyebrow {
+  margin: 0 0 1rem;
+  color: var(--accent);
+  font-size: 0.9375rem;
+  font-weight: 600;
 }
 
 h1 {
+  max-width: 12em;
   margin: 0;
-  font-size: clamp(1.65rem, 4.2vw, 2.25rem);
-  line-height: 1.4;
-  letter-spacing: -0.025em;
+  color: var(--ink);
+  font-family: var(--heading-font);
+  font-size: clamp(2.15rem, 6.25vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.055em;
 }
 
-p {
-  margin: 0 0 1.25em;
+h1 span {
+  display: block;
 }
 
 .byline {
-  margin: 0.4rem 0 2rem;
-  color: #555;
+  margin: clamp(1.25rem, 3vw, 1.8rem) 0 0;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.chapter {
+  display: grid;
+  grid-template-columns: minmax(7.25rem, 1fr) minmax(0, 43rem);
+  gap: clamp(1.5rem, 5vw, 4.75rem);
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--rule);
+}
+
+.chapter + .chapter {
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.chapter h2 {
+  margin: 0;
+  color: var(--accent);
+  font-family: var(--heading-font);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.prose p {
+  margin: 0;
+}
+
+.prose p + p {
+  margin-top: 1.4em;
 }
 
 a {
-  color: #174784;
-  text-underline-offset: 0.16em;
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration-color: #829b8c;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+a:hover {
+  text-decoration-color: currentColor;
 }
 
 a:focus-visible {
@@ -49,14 +135,27 @@ a:focus-visible {
   scroll-margin-top: 1rem;
 }
 
-.profile {
-  margin: 2rem 0 0;
-  font-size: 0.9rem;
+@media (max-width: 43rem) {
+  body {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .chapter {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.9rem;
+    padding-top: 1.15rem;
+  }
 }
 
 @media print {
   @page {
     margin: 16mm;
+  }
+
+  :root {
+    color: #000;
+    background: #fff;
   }
 
   body {
@@ -68,6 +167,48 @@ a:focus-visible {
   .document {
     max-width: none;
     padding: 0;
+  }
+
+  .masthead {
+    padding: 0 0 4mm;
+  }
+
+  .profile {
+    display: none;
+  }
+
+  .intro {
+    padding-block: 6mm;
+  }
+
+  h1 {
+    font-size: 24pt;
+  }
+
+  h1 span {
+    display: inline;
+  }
+
+  .byline {
+    margin-top: 2mm;
+  }
+
+  .chapter {
+    display: block;
+    padding-top: 3mm;
+  }
+
+  .chapter + .chapter {
+    margin-top: 5mm;
+  }
+
+  .chapter h2 {
+    margin-bottom: 2mm;
+    break-after: avoid;
+  }
+
+  .prose p + p {
+    margin-top: 2.5mm;
   }
 
   a {
