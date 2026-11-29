@@ -4,69 +4,101 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="고세진이 중앙대학교 공공인재학부 학생회에서 대관, 상주 근무, 총투표, 증명서 발급 업무를 웹으로 옮긴 과정입니다.">
-  <meta name="theme-color" content="#faf8f2">
+  <meta name="theme-color" content="#f5f3ea">
   <title>고세진 | 업무 자동화 포트폴리오</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&amp;family=Noto+Serif+KR:wght@700&amp;display=swap">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body id="top">
-  <div class="document">
-    <header class="masthead">
-      <p class="name">고세진</p>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="name" href="#top">고세진</a>
       <a class="profile" href="https://github.com/sejinko131">GitHub 프로필</a>
-    </header>
+    </div>
+  </header>
 
-    <main id="main">
-      <header class="intro" id="about">
-        <p class="eyebrow">업무 자동화 포트폴리오</p>
-        <h1>학생회 업무를 <span>웹으로 옮긴 과정</span></h1>
-        <p class="byline">중앙대학교 공공인재학부 정책학 트랙</p>
-      </header>
-
-      <section class="chapter" id="projects" aria-labelledby="projects-title">
-        <h2 id="projects-title">프로젝트</h2>
-        <div class="prose">
-          <p id="booking">
-            시험기간에 세미나실 대관 신청이 몰리면, 신청을 받을 때마다 해당 시간에 이미 예약이 있는지 확인해야 했습니다.
-            사물함 신청도 들어올 때마다 남은 자리를 다시 확인해야 했습니다.
-            2025년 11월에 두 업무를 웹으로 옮겼습니다.
-            <span id="approach">세미나실은 날짜와 시간대별로, 사물함은 자리별로 배정 상태를 확인할 수 있게 만들었습니다.</span>
-            학생은 웹에서 신청하고 담당자는 같은 시스템에서 신청 내역과 배정 현황을 확인할 수 있게 됐습니다.
-            <a href="https://github.com/sejinko131/seminar-booking">세미나실 대관 코드</a>도 공개해 두었습니다.
-          </p>
-
-          <p id="attendance">
-            2026년 3월에 학생회실 상주 근무를 시작했습니다. 근무표에는 예정된 사람만 적혀 있어 실제로 출근했는지, 대타가 생기면 누가 근무했는지 따로 확인해야 했습니다.
-            2학기부터는 학생회실 PC에서 출근을 기록하는 프로그램을 만들고, 교대가 생겼을 때 실제 근무자를 별도로 확인할 수 있도록 절차를 정했습니다.
-          </p>
-
-          <p id="vote">
-            2026년 10월에는 학생총회가 정족수 미달로 열리지 않아 회칙 개정안을 재학생 총투표에 부쳤습니다.
-            외부 전자투표 서비스 이용료와 수기로 진행할 때 학생회가 맡아야 할 일을 비교한 뒤, 직접 투표 사이트를 만들기로 했습니다.
-            <span id="ai">유권자 명부에 있는 학생만 문자 인증을 거쳐 투표하도록 하고, 한 사람이 두 번 투표할 수 없도록 했습니다. 기권을 포함한 투표 조건을 정리해 AI 코딩 도구로 구현했습니다.</span>
-            투표 기간에는 학생들에게 개별로 연락해 회칙을 왜 고치려는지 설명하고 참여를 부탁했습니다.
-            학생회칙은 <time datetime="2026-10-19">2026년 10월 19일</time> 전부개정됐습니다.
-          </p>
-
-          <p id="portal">
-            11월에 인수인계를 준비하면서 다음 학생회가 대관, 사물함, 상주 근무에 쓰는 사이트를 각각 익혀야 한다는 점이 걸렸습니다.
-            접속 주소와 사용법을 업무마다 따로 넘기는 대신 세 서비스를
-            <a href="https://cau17vote.cloud/#home">공공인재학부 업무포털</a>에 모았습니다.
-            학생이 <a href="https://cau17vote.cloud/#/services/seminar">세미나실을 예약</a>하는 화면과 집행부가 승인·배정하는 화면을 나누고, 각 역할에 필요한 권한을 정했습니다.
-            접속 경로와 업무별 운영 절차도 인수인계할 수 있도록 정리했습니다.
-          </p>
-
-          <p id="impact">
-            <span id="adoption">그동안 수기로 발급하던 <a href="https://cau17vote.cloud/#/services/certificates">활동증명서</a>도 포털에서 신청할 수 있게 했습니다.</span>
-            학생회가 신청자의 활동 내역을 확인하고 승인하면, 학생은 본인의 신청 내역에서 증명서를 PDF로 받을 수 있습니다.
-            담당자는 같은 포털에서 발급 내역을 확인할 수 있습니다.
-          </p>
+  <main id="main">
+    <section class="hero" id="about" aria-labelledby="portfolio-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">업무 자동화 포트폴리오</p>
+          <h1 id="portfolio-title">학생회 업무를 <span>웹으로 옮긴 과정</span></h1>
+          <p class="hero-lede">세미나실 예약부터 총투표와 활동증명서 발급까지, 학생회에서 맡았던 업무를 웹에서 처리할 수 있게 만들었습니다.</p>
+          <p class="byline">중앙대학교 공공인재학부 정책학 트랙</p>
+          <a class="hero-link" href="https://cau17vote.cloud/#home">실제 업무포털 보기</a>
         </div>
+        <div class="hero-art">
+          <img src="./assets/student-office.jpg" width="1120" height="896" alt="노트북과 예약 기록지, 사물함 열쇠가 놓인 학생회실 책상 일러스트" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">프로젝트</h2>
+
+        <article class="project" aria-labelledby="booking-title">
+          <h3 id="booking-title">세미나실 대관과 사물함 신청</h3>
+          <div class="prose">
+            <p id="booking">
+              시험기간에 세미나실 대관 신청이 몰리면, 신청을 받을 때마다 해당 시간에 이미 예약이 있는지 확인해야 했습니다.
+              사물함 신청도 들어올 때마다 남은 자리를 다시 확인해야 했습니다.
+              2025년 11월에 두 업무를 웹으로 옮겼습니다.
+              <span id="approach">세미나실은 날짜와 시간대별로, 사물함은 자리별로 배정 상태를 확인할 수 있게 만들었습니다.</span>
+              학생은 웹에서 신청하고 담당자는 같은 시스템에서 신청 내역과 배정 현황을 확인할 수 있게 됐습니다.
+              <a href="https://github.com/sejinko131/seminar-booking">세미나실 대관 코드</a>도 공개해 두었습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="project" aria-labelledby="attendance-title">
+          <h3 id="attendance-title">학생회실 상주 근무</h3>
+          <div class="prose">
+            <p id="attendance">
+              2026년 3월에 학생회실 상주 근무를 시작했습니다. 근무표에는 예정된 사람만 적혀 있어 실제로 출근했는지, 대타가 생기면 누가 근무했는지 따로 확인해야 했습니다.
+              2학기부터는 학생회실 PC에서 출근을 기록하는 프로그램을 만들고, 교대가 생겼을 때 실제 근무자를 별도로 확인할 수 있도록 절차를 정했습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="project" aria-labelledby="vote-title">
+          <h3 id="vote-title">학생회칙 전부개정 총투표</h3>
+          <div class="prose">
+            <p id="vote">
+              2026년 10월에는 학생총회가 정족수 미달로 열리지 않아 회칙 개정안을 재학생 총투표에 부쳤습니다.
+              외부 전자투표 서비스 이용료와 수기로 진행할 때 학생회가 맡아야 할 일을 비교한 뒤, 직접 투표 사이트를 만들기로 했습니다.
+              <span id="ai">유권자 명부에 있는 학생만 문자 인증을 거쳐 투표하도록 하고, 한 사람이 두 번 투표할 수 없도록 했습니다. 기권을 포함한 투표 조건을 정리해 AI 코딩 도구로 구현했습니다.</span>
+              투표 기간에는 학생들에게 개별로 연락해 회칙을 왜 고치려는지 설명하고 참여를 부탁했습니다.
+              학생회칙은 <time datetime="2026-10-19">2026년 10월 19일</time> 전부개정됐습니다.
+            </p>
+          </div>
+        </article>
+
+        <article class="project project-feature" aria-labelledby="portal-title">
+          <h3 id="portal-title">공공인재학부 통합 업무포털</h3>
+          <div class="prose">
+            <p id="portal">
+              11월에 인수인계를 준비하면서 다음 학생회가 대관, 사물함, 상주 근무에 쓰는 사이트를 각각 익혀야 한다는 점이 걸렸습니다.
+              접속 주소와 사용법을 업무마다 따로 넘기는 대신 세 서비스를
+              <a href="https://cau17vote.cloud/#home">공공인재학부 업무포털</a>에 모았습니다.
+              학생이 <a href="https://cau17vote.cloud/#/services/seminar">세미나실을 예약</a>하는 화면과 집행부가 승인·배정하는 화면을 나누고, 각 역할에 필요한 권한을 정했습니다.
+              접속 경로와 업무별 운영 절차도 인수인계할 수 있도록 정리했습니다.
+            </p>
+
+            <p id="impact">
+              <span id="adoption">그동안 수기로 발급하던 <a href="https://cau17vote.cloud/#/services/certificates">활동증명서</a>도 포털에서 신청할 수 있게 했습니다.</span>
+              학생회가 신청자의 활동 내역을 확인하고 승인하면, 학생은 본인의 신청 내역에서 증명서를 PDF로 받을 수 있습니다.
+              담당자는 같은 포털에서 발급 내역을 확인할 수 있습니다.
+            </p>
+          </div>
+        </article>
       </section>
 
-      <section class="chapter" aria-labelledby="experience-title">
+      <section class="experience" aria-labelledby="experience-title">
         <h2 id="experience-title">이력과 활동</h2>
         <div class="prose">
           <p id="experience">
@@ -82,7 +114,7 @@
           </p>
         </div>
       </section>
-    </main>
-  </div>
+    </div>
+  </main>
 </body>
 </html>
